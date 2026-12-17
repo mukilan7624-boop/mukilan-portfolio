@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mukilan | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Hi, I'm Mukilan 👋</h1>
+    <h2>B.Tech IT Student at VCET</h2>
+    <p>Aspiring Software Developer</p>
+</header>
+
+<section>
+    <h3>About Me</h3>
+    <p>I am an IT student interested in Software Development,
+    Web Development and Data Analytics.</p>
+</section>
+
+<section>
+    <h3>My Skills</h3>
+    <div class="skills">
+        <div>HTML</div>
+        <div>Java</div>
+        <div>Python</div>
+        <div>C</div>
+        <div>C++</div>
+    </div>
+</section>
+
+<section>
+    <h3>Education</h3>
+    <p>B.Tech Information Technology - VCET</p>
+</section>
+
+<section>
+    <h3>My Interests</h3>
+    <p>Software Development | Web Development | Data Analytics</p>
+</section>
+
+<section>
+    <h3>Contact Me</h3>
+    <p>Let's connect and learn together!</p>
+    <a href="https://www.linkedin.com/">Connect on LinkedIn</a>
+</section>
+
+<footer>
+    <p>© 2026 Mukilan. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
